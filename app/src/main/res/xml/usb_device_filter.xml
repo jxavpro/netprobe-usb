@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Standard USB CDC-ECM (Communications Device Class / Ethernet Control Model) -->
+    <usb-device class="2" subclass="6" />
+    <!-- Standard USB CDC-NCM -->
+    <usb-device class="2" subclass="13" />
+
+    <!-- Realtek RTL8152 / RTL8153 / RTL8156 (VID 0x0BDA = 3034) -->
+    <usb-device vendor-id="3034" product-id="33106" /> <!-- 0x8152 -->
+    <usb-device vendor-id="3034" product-id="33107" /> <!-- 0x8153 -->
+    <usb-device vendor-id="3034" product-id="33110" /> <!-- 0x8156 -->
+    <usb-device vendor-id="3034" product-id="33104" /> <!-- 0x8150 -->
+
+    <!-- ASIX AX88179 / AX88178A / AX88772x (VID 0x0B95 = 2965) -->
+    <usb-device vendor-id="2965" product-id="6032" />  <!-- 0x1790 AX88179 -->
+    <usb-device vendor-id="2965" product-id="6026" />  <!-- 0x178A AX88178A -->
+    <usb-device vendor-id="2965" product-id="30496" /> <!-- 0x7720 AX88772 -->
+    <usb-device vendor-id="2965" product-id="30506" /> <!-- 0x772A AX88772A -->
+    <usb-device vendor-id="2965" product-id="30507" /> <!-- 0x772B AX88772B -->
+    <usb-device vendor-id="2965" product-id="5920" />  <!-- 0x1720 AX88172 -->
+    <usb-device vendor-id="2965" product-id="6016" />  <!-- 0x1780 AX88178 -->
+
+    <!-- TP-Link UE300 / UE330 (RTL8153 OEM, VID 0x2357 = 9047) -->
+    <usb-device vendor-id="9047" product-id="1537" />  <!-- 0x0601 -->
+    <usb-device vendor-id="9047" product-id="1538" />  <!-- 0x0602 -->
+
+    <!-- Samsung RTL8153 OEM (VID 0x04E8 = 1256) -->
+    <usb-device vendor-id="1256" product-id="40961" /> <!-- 0xA101 -->
+
+    <!-- Lenovo RTL8153 OEM (VID 0x17EF = 6127) -->
+    <usb-device vendor-id="6127" product-id="29199" /> <!-- 0x720F -->
+    <usb-device vendor-id="6127" product-id="29204" /> <!-- 0x7214 -->
+
+    <!-- Dell RTL8153 OEM (VID 0x413C = 16700) -->
+    <usb-device vendor-id="16700" product-id="33191" /> <!-- 0x81A7 -->
+    <usb-device vendor-id="16700" product-id="33192" /> <!-- 0x81A8 -->
+
+    <!-- Apple USB Ethernet (AX88772, VID 0x05AC = 1452) -->
+    <usb-device vendor-id="1452" product-id="5122" />  <!-- 0x1402 -->
+
+    <!-- Cable Matters / Plugable / Belkin / StarTech common OEMs -->
+    <usb-device vendor-id="1286" product-id="20500" /> <!-- 0x0506 / Belkin -->
+    <usb-device vendor-id="1060" product-id="30720" /> <!-- Microchip LAN7800/7500 -->
+</resources>
